@@ -23,7 +23,7 @@
 | Jae Hyeok Kim | Co-founder, software developer | NUS Computer Science, Dec 2026 | ~8 | Aug 2025 | [@zzawook](https://github.com/zzawook) |
 | Dobin Kim | Co-founder, software developer | NTU Computer Science, May 2027 | ~8 | Aug 2025 | [@kimdobinn](https://github.com/kimdobinn) |
 
-**Team changes:** Our team was accepted into SEP in September 2025 under the name GreenerSupply (Greener Supply Chain), led by Park Jihae, with an AI tool for supply-chain carbon accounting. The team pivoted to Flow, a personal finance app, in August 2025, and Park Jihae has since left the team. Jae Hyeok Kim and Dobin Kim continue Flow.
+**Team changes:** Our team was accepted into SEP in September 2025 under the name GreenerSupply (Greener Supply Chain); the SEP records list Park Jihae, Gao Xinyue and Dobin Kim. The team pivoted to Flow, a personal finance app, and Park Jihae and Gao Xinyue are no longer part of the team. Jae Hyeok Kim (NUS Computer Science) joined as co-founder of Flow in August 2025 and builds the app with Dobin Kim.
 
 ## 3. Problem, solution and SEP milestones
 
