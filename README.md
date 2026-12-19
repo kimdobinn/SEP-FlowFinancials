@@ -43,6 +43,10 @@
 
 ## 4. Updates (newest first)
 
+### Pulse — Dec 2026
+- Moved our code into the SEP GitHub organisation (private repo `ntu-ccds-sep/sep-2027-flow`) and set up for the new weekly reporting format starting Jan 2027.
+- Blocking: time is limited (~8 h/week each) during exams and job applications; Savings Goals still runs on sample data.
+
 ### Update 5 — Nov 2026
 **Video:** [Flow Financials – SEP Update 5 – Nov 2026](https://youtube.com/shorts/4Q9iQZ0wlI4) (2:29)
 
