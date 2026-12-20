@@ -6,7 +6,7 @@
 
 | Field | Answer |
 |---|---|
-| Status | Active — last updated 26 Nov 2026 |
+| Status | Active — last updated 20 Dec 2026 |
 | Idea conceived · team formed · joined SEP | Aug 2025 · Aug 2025 · Sep 2025 (accepted as GreenerSupply; see Team changes) |
 | Stage | Prototype |
 | Company incorporated? | No |
